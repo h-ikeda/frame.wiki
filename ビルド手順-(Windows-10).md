@@ -9,3 +9,17 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windo
 `npm --version` => `4.0.5`
 
 以下の手順でコマンドを実行すると、ブラウザで閲覧可能な状態にビルドできます。
+
+▼コードを取得 (ホームディレクトリにダウンロードする場合。)
+```
+cd $HOME
+git clone https://github.com/1stop-st/frame.git
+```
+"dest" ディレクトリに、生成されたファイルが出力されます。
+
+▼distディレクトリをブラウザで閲覧
+```
+Invoke-Item dist\index.html
+```
+
+以上です。
