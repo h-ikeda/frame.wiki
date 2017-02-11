@@ -1,4 +1,4 @@
-# Node.jsのインストール
+## Node.jsのインストール
 Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windows用のインストールパッケージをダウンロードして実行します。
 
 ▼ node.jsとnpm(パッケージマネージャ)をインストールします。デフォルトでPATHも追加されます。  
@@ -8,11 +8,16 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windo
 `node --version` => `v7.4.0`  
 `npm --version` => `4.0.5`
 
+## ソースコードのビルド
 以下の手順でコマンドを実行すると、ブラウザで閲覧可能な状態にビルドできます。
 
 ▼コードを取得 (ホームディレクトリにダウンロードする場合。)  
 `cd $HOME`  
 `git clone https://github.com/1stop-st/frame.git`
+
+▼ダウンロードして作成されたフォルダに移動し、ビルドを実行します。  
+`cd frame`  
+`npm install`
 
 "dest" ディレクトリに、生成されたファイルが出力されます。
 
