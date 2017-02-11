@@ -22,5 +22,5 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windo
 
 ▼distディレクトリをブラウザで閲覧  
 `Invoke-Item dist\index.html`
-
+***
 以上です。
