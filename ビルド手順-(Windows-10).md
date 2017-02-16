@@ -21,6 +21,6 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windo
 "dest" ディレクトリに、生成されたファイルが出力されます。
 
 ▼distディレクトリをブラウザで閲覧  
-`Invoke-Item dist\index.html`
+`Invoke-Item dest\index.html`
 ***
 以上です。
