@@ -16,11 +16,12 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Windo
 
 ▼ダウンロードして作成されたフォルダに移動し、ビルドを実行します。  
 `cd frame`  
-`npm install`
+`npm install`  
+`nom run build`
 # 実行
-"dest" ディレクトリに、生成されたファイルが出力されます。
+"dist" ディレクトリに、生成されたファイルが出力されます。
 
 ▼distディレクトリをブラウザで閲覧  
-`Invoke-Item dest\index.html`
+`Invoke-Item dist\index.html`
 ***
 以上です。
