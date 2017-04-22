@@ -13,12 +13,13 @@ Node.js公式サイト([https://nodejs.org/](https://nodejs.org/))より、Mac�
 `git clone https://github.com/1stop-st/frame.git`
 
 ▼ダウンロードして作成されたフォルダに移動し、ビルドを実行します。  
-`cd frame`
-`npm install`
+`cd frame`  
+`npm install`  
+`nom run build`
 
-"dest" ディレクトリに、生成されたファイルが出力されます。
+"dist" ディレクトリに、生成されたファイルが出力されます。
 
 ▼destディレクトリをブラウザで閲覧  
-`open dest/index.html`
+`open dist/index.html`
 
 以上です。
